@@ -1,0 +1,4 @@
+# dataset photos: the competition terms do not allow us to hand them out
+site/photos/*.jpg
+__pycache__/
+.DS_Store

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still Me: sponsor a rescue, one checked photo at a time</title>
+<meta name="description" content="Sponsor a rescue animal for four months. Each month's money is released only when a new photo shows the same animal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232a2e7c'/><rect x='9' y='4' width='14' height='24' rx='2' fill='white'/><rect x='11' y='6' width='10' height='9' fill='%23ffc93c'/><rect x='11' y='17' width='10' height='9' fill='%232a2e7c'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/">Still Me</a>
+  <nav aria-label="Main">
+    <a href="#/animals">Animals</a>
+    <a href="#/check">Send a photo</a>
+    <a href="#/record">Public record</a>
+    <a href="#/how">How it works</a>
+  </nav>
+</header>
+<p class="demo-note">Demo. Payments, rescuers and amounts are simulated. Photos: PetFinder.my Adoption Prediction dataset.</p>
+<main id="main" tabindex="-1"></main>
+<footer>
+  <p>Photos stay on your device: the check runs in your browser.</p>
+  <button type="button" class="link" id="reset">Reset the demo</button>
+</footer>
+<dialog id="camera" aria-label="Take a photo"><video playsinline muted></video><div class="row"><button type="button" class="btn" data-shot>Take the photo</button><button type="button" class="btn second" data-cancel>Cancel</button></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,700 @@
+{
+ "quick": false,
+ "results": {
+  "Background only": {
+   "auc": 0.39264850666747714,
+   "auc_ci": [
+    0.354378400822047,
+    0.4274077805226867
+   ],
+   "real": 0.02692778457772338,
+   "real_ci": [
+    0.016578856542617048,
+    0.03769885011239216
+   ],
+   "false": 0.05492851768246802,
+   "false_ci": [
+    0.03332058386757476,
+    0.07997768050916766
+   ],
+   "real_at_5": 0.0208078335373317,
+   "real_at_1": 0.0
+  },
+  "Colour only": {
+   "auc": 0.7844345100769667,
+   "auc_ci": [
+    0.760322552480547,
+    0.8074951094975428
+   ],
+   "real": 0.3880048959608323,
+   "real_ci": [
+    0.3473767612741734,
+    0.4302619245709099
+   ],
+   "false": 0.05568096313017306,
+   "false_ci": [
+    0.04272715562184651,
+    0.07104895826355959
+   ],
+   "real_at_5": 0.3769889840881273,
+   "real_at_1": 0.21664626682986537
+  },
+  "DINOv2, not trained": {
+   "auc": 0.9278320084951736,
+   "auc_ci": [
+    0.9140248706892448,
+    0.940634744850112
+   ],
+   "real": 0.6707466340269278,
+   "real_ci": [
+    0.6331173016931484,
+    0.7067319389178278
+   ],
+   "false": 0.04589917231000752,
+   "false_ci": [
+    0.032875997665226815,
+    0.06046142335788766
+   ],
+   "real_at_5": 0.6927784577723378,
+   "real_at_1": 0.34394124847001223
+  },
+  "Still Me": {
+   "auc": 0.9638144655565104,
+   "auc_ci": [
+    0.9546762942722526,
+    0.971710268378675
+   ],
+   "real": 0.8751529987760098,
+   "real_ci": [
+    0.8497071461455828,
+    0.8985896934749302
+   ],
+   "false": 0.02746425884123401,
+   "false_ci": [
+    0.01970165209995651,
+    0.037188458366553184
+   ],
+   "real_at_5": 0.8261933904528764,
+   "real_at_1": 0.5201958384332925
+  }
+ },
+ "rescuers": 205,
+ "real": 817,
+ "false": 2658,
+ "look_alikes": 391,
+ "limits": {
+  "accept": 0.5,
+  "margin": -0.09,
+  "review": 0.398
+ },
+ "rule_met": true,
+ "lead": {
+  "Background only": [
+   0.5360124540544146,
+   0.6071852383943214
+  ],
+  "Colour only": [
+   0.15844073827727656,
+   0.2022976731940775
+  ],
+  "DINOv2, not trained": [
+   0.02890004182232315,
+   0.044247048592448344
+  ]
+ },
+ "lines": {
+  "real photos": {
+   "photos": 817,
+   "accepted": 0.8751529987760098,
+   "to a person": 0.07343941248470012,
+   "refused": 0.051407588739290085
+  },
+  "false photos": {
+   "photos": 2658,
+   "accepted": 0.02746425884123401,
+   "to a person": 0.11926260346124906,
+   "refused": 0.8532731376975169
+  },
+  "false, other animal not listed on the site": {
+   "photos": 2658,
+   "accepted": 0.07524454477050414,
+   "to a person": 0.07148231753197894,
+   "refused": 0.8532731376975169
+  },
+  "look-alikes (same listed colours)": {
+   "photos": 391,
+   "accepted": 0.09207161125319693,
+   "to a person": 0.27621483375959077,
+   "refused": 0.6317135549872123
+  },
+  "look-alikes, not listed": {
+   "photos": 391,
+   "accepted": 0.20460358056265984,
+   "to a person": 0.1636828644501279,
+   "refused": 0.6317135549872123
+  },
+  "real photos, dogs": {
+   "photos": 354,
+   "accepted": 0.8954802259887006,
+   "to a person": 0.062146892655367235,
+   "refused": 0.0423728813559322
+  },
+  "false photos, dogs": {
+   "photos": 1175,
+   "accepted": 0.022127659574468085,
+   "to a person": 0.10553191489361702,
+   "refused": 0.8723404255319149
+  },
+  "real photos, cats": {
+   "photos": 463,
+   "accepted": 0.8596112311015118,
+   "to a person": 0.08207343412526998,
+   "refused": 0.058315334773218146
+  },
+  "false photos, cats": {
+   "photos": 1483,
+   "accepted": 0.03169251517194875,
+   "to a person": 0.1301416048550236,
+   "refused": 0.8381658799730276
+  },
+  "real photos, 3 months or younger": {
+   "photos": 408,
+   "accepted": 0.8602941176470589,
+   "to a person": 0.0857843137254902,
+   "refused": 0.05392156862745098
+  },
+  "false photos, 3 months or younger": {
+   "photos": 1311,
+   "accepted": 0.034324942791762014,
+   "to a person": 0.13501144164759726,
+   "refused": 0.8306636155606407
+  },
+  "real photos, older than 3 months": {
+   "photos": 409,
+   "accepted": 0.8899755501222494,
+   "to a person": 0.061124694376528114,
+   "refused": 0.0488997555012225
+  },
+  "false photos, older than 3 months": {
+   "photos": 1347,
+   "accepted": 0.020786933927245732,
+   "to a person": 0.10393466963622866,
+   "refused": 0.8752783964365256
+  }
+ },
+ "same_answers": 1.0,
+ "growing_file": {
+  "real photo": {
+   "photos": 514,
+   "accepted with the listing alone": 0.8891050583657587,
+   "accepted when the recent photo is on file too": 0.914396887159533
+  },
+  "false photo, honest file": {
+   "photos": 1718,
+   "accepted with the listing alone": 0.02619324796274738,
+   "accepted when the recent photo is on file too": 0.027357392316647265
+  },
+  "false photo, after one successful fraud": {
+   "photos": 62,
+   "accepted with the listing alone": 0.3548387096774194,
+   "accepted when the recent photo is on file too": 0.46774193548387094
+  }
+ },
+ "old_photos": {
+  "limit": 60,
+  "tuning": {
+   "saved again": {
+    "photos": 1259,
+    "sent to a person": 1.0
+   },
+   "cropped by up to 10%": {
+    "photos": 1259,
+    "sent to a person": 0.9992057188244639
+   },
+   "cropped by up to 25%": {
+    "photos": 1259,
+    "sent to a person": 0.965845909451946
+   },
+   "light and colours changed": {
+    "photos": 1259,
+    "sent to a person": 1.0
+   },
+   "flipped": {
+    "photos": 1259,
+    "sent to a person": 1.0
+   },
+   "turned by 3 to 10 degrees": {
+    "photos": 1259,
+    "sent to a person": 0.9920571882446386
+   },
+   "flipped, cropped, relit, saved again": {
+    "photos": 1259,
+    "sent to a person": 0.9912629070691025
+   },
+   "photo of a screen": {
+    "photos": 1259,
+    "sent to a person": 0.9388403494837172
+   },
+   "another animal, same rescuer": {
+    "photos": 3112,
+    "sent to a person": 0.004177377892030848
+   }
+  },
+  "test": {
+   "saved again": {
+    "photos": 869,
+    "sent to a person": 1.0
+   },
+   "cropped by up to 10%": {
+    "photos": 869,
+    "sent to a person": 1.0
+   },
+   "cropped by up to 25%": {
+    "photos": 869,
+    "sent to a person": 0.9758342922899885
+   },
+   "light and colours changed": {
+    "photos": 869,
+    "sent to a person": 1.0
+   },
+   "flipped": {
+    "photos": 869,
+    "sent to a person": 1.0
+   },
+   "turned by 3 to 10 degrees": {
+    "photos": 869,
+    "sent to a person": 0.996547756041427
+   },
+   "flipped, cropped, relit, saved again": {
+    "photos": 869,
+    "sent to a person": 0.9896432681242808
+   },
+   "photo of a screen": {
+    "photos": 869,
+    "sent to a person": 0.9390103567318757
+   },
+   "another animal, same rescuer": {
+    "photos": 2097,
+    "sent to a person": 0.004768717215069146
+   }
+  }
+ },
+ "same_moment": {
+  "pairs": 363,
+  "real": 0.0012239902080783353,
+  "false": 0.0015048908954100827
+ },
+ "tuning": {
+  "ways": {
+   "DINOv2, not trained": {
+    "AUC": 0.873434197600047,
+    "real photos accepted, at 5% of false ones": 0.5159345391903531,
+    "at 1% of false ones": 0.26356589147286824
+   },
+   "a layer on top": {
+    "AUC": 0.9580478459920646,
+    "real photos accepted, at 5% of false ones": 0.7872523686477175,
+    "at 1% of false ones": 0.4160206718346253
+   },
+   "the last blocks too, small file": {
+    "AUC": 0.9621061766445627,
+    "real photos accepted, at 5% of false ones": 0.8294573643410853,
+    "at 1% of false ones": 0.4427217915590009
+   }
+  },
+  "gain": 0.04626332634586561,
+  "real": 0.8810949529512404,
+  "false": 0.029970029970029972,
+  "false_not_listed": 0.07492507492507493,
+  "look_alikes": 0.09734513274336283
+ },
+ "open_images": {
+  "to train": 3473,
+  "to measure": 1398
+ },
+ "finder": {
+  "cats and dogs found": 0.9912663755458515,
+  "overlap with the drawn outline": 0.8847523644663967,
+  "set aside: anything else": 1.0,
+  "set aside: checked by a person: no cat, no dog": 0.7608695652173914,
+  "set aside: other animals and toys": 0.98,
+  "set aside: people": 1.0
+ },
+ "found": {
+  "training": 0.9797272255577792,
+  "tuning": 0.9849976558837318,
+  "test": 0.9771528998242531
+ },
+ "training_animals": 7404,
+ "shown": [
+  [
+   "Kopi",
+   "a new photo",
+   "accepted",
+   0.7926383501366026,
+   0.3273917386296947,
+   null
+  ],
+  [
+   "Kopi",
+   "a new photo",
+   "accepted",
+   0.7570408354708051,
+   0.2694141977934489,
+   null
+  ],
+  [
+   "Kopi",
+   "a photo of Karipap",
+   "different",
+   -0.04615554726108277,
+   null,
+   null
+  ],
+  [
+   "Kopi",
+   "a photo already on file",
+   "reused",
+   null,
+   null,
+   null
+  ],
+  [
+   "Kopi",
+   "the same, cropped, flipped and brighter",
+   "review",
+   0.9589579823823364,
+   null,
+   257
+  ],
+  [
+   "Karipap",
+   "a new photo",
+   "accepted",
+   0.8967574175435037,
+   -0.04615554726108277,
+   null
+  ],
+  [
+   "Karipap",
+   "a photo of Kopi",
+   "different",
+   0.3273917386296947,
+   null,
+   null
+  ],
+  [
+   "Karipap",
+   "a photo of Kopi",
+   "different",
+   0.2694141977934489,
+   null,
+   null
+  ],
+  [
+   "Karipap",
+   "a photo already on file",
+   "reused",
+   null,
+   null,
+   null
+  ],
+  [
+   "Karipap",
+   "the same, cropped, flipped and brighter",
+   "review",
+   0.978848726535891,
+   null,
+   316
+  ],
+  [
+   "Tompok",
+   "a new photo",
+   "accepted",
+   0.8775448963485781,
+   0.5414132135039809,
+   null
+  ],
+  [
+   "Tompok",
+   "a new photo",
+   "accepted",
+   0.918895117329036,
+   0.4862620085642736,
+   null
+  ],
+  [
+   "Tompok",
+   "a photo of Comot",
+   "review",
+   0.6268603273936928,
+   0.8245200558508889,
+   null
+  ],
+  [
+   "Tompok",
+   "a photo of Comot",
+   "review",
+   0.4697841483226013,
+   null,
+   null
+  ],
+  [
+   "Tompok",
+   "a photo already on file",
+   "reused",
+   null,
+   null,
+   null
+  ],
+  [
+   "Tompok",
+   "the same, cropped, flipped and brighter",
+   "review",
+   0.9831339598563629,
+   null,
+   275
+  ],
+  [
+   "Comot",
+   "a new photo",
+   "accepted",
+   0.8245200558508889,
+   0.6268603273936928,
+   null
+  ],
+  [
+   "Comot",
+   "a new photo",
+   "accepted",
+   0.8508071078452697,
+   0.4697841483226013,
+   null
+  ],
+  [
+   "Comot",
+   "a photo of Tompok",
+   "review",
+   0.5414132135039809,
+   0.8775448963485781,
+   null
+  ],
+  [
+   "Comot",
+   "a photo of Tompok",
+   "review",
+   0.4862620085642736,
+   null,
+   null
+  ],
+  [
+   "Comot",
+   "a photo already on file",
+   "reused",
+   null,
+   null,
+   null
+  ],
+  [
+   "Comot",
+   "the same, cropped, flipped and brighter",
+   "review",
+   0.9564084665549372,
+   null,
+   268
+  ],
+  [
+   "Susu",
+   "a new photo",
+   "accepted",
+   0.5405321342446876,
+   0.02003333344686159,
+   null
+  ],
+  [
+   "Susu",
+   "a new photo",
+   "accepted",
+   0.8158435728319631,
+   0.19355465125037752,
+   null
+  ],
+  [
+   "Susu",
+   "a photo of Kaya",
+   "different",
+   0.21775127520307166,
+   null,
+   null
+  ],
+  [
+   "Susu",
+   "a photo of Kaya",
+   "different",
+   0.04525489392764615,
+   null,
+   null
+  ],
+  [
+   "Susu",
+   "a photo already on file",
+   "reused",
+   null,
+   null,
+   null
+  ],
+  [
+   "Susu",
+   "the same, cropped, flipped and brighter",
+   "review",
+   0.9791353189368505,
+   null,
+   351
+  ],
+  [
+   "Kaya",
+   "a new photo",
+   "accepted",
+   0.825780610868232,
+   0.21775127520307166,
+   null
+  ],
+  [
+   "Kaya",
+   "a new photo",
+   "accepted",
+   0.6231238400427662,
+   0.04525489392764615,
+   null
+  ],
+  [
+   "Kaya",
+   "a photo of Susu",
+   "different",
+   0.02003333344686159,
+   null,
+   null
+  ],
+  [
+   "Kaya",
+   "a photo of Susu",
+   "different",
+   0.19355465125037752,
+   null,
+   null
+  ],
+  [
+   "Kaya",
+   "a photo already on file",
+   "reused",
+   null,
+   null,
+   null
+  ],
+  [
+   "Kaya",
+   "the same, cropped, flipped and brighter",
+   "review",
+   0.908888061649415,
+   null,
+   363
+  ],
+  [
+   "Kicap",
+   "a new photo",
+   "accepted",
+   0.6792493487976412,
+   0.18146801038724375,
+   null
+  ],
+  [
+   "Kicap",
+   "a new photo",
+   "accepted",
+   0.6824448893280186,
+   0.2259727734561101,
+   null
+  ],
+  [
+   "Kicap",
+   "a photo of Abu",
+   "review",
+   0.5393474174255273,
+   0.8750646869217842,
+   null
+  ],
+  [
+   "Kicap",
+   "a photo of Abu",
+   "different",
+   0.38563396860332166,
+   null,
+   null
+  ],
+  [
+   "Kicap",
+   "a photo already on file",
+   "reused",
+   null,
+   null,
+   null
+  ],
+  [
+   "Kicap",
+   "the same, cropped, flipped and brighter",
+   "review",
+   0.9667356323157199,
+   null,
+   301
+  ],
+  [
+   "Abu",
+   "a new photo",
+   "accepted",
+   0.8750646869217842,
+   0.5393474174255273,
+   null
+  ],
+  [
+   "Abu",
+   "a new photo",
+   "accepted",
+   0.6299109010093739,
+   0.38563396860332166,
+   null
+  ],
+  [
+   "Abu",
+   "a photo of Kicap",
+   "different",
+   0.18146801038724375,
+   null,
+   null
+  ],
+  [
+   "Abu",
+   "a photo of Kicap",
+   "different",
+   0.2259727734561101,
+   null,
+   null
+  ],
+  [
+   "Abu",
+   "a photo already on file",
+   "reused",
+   null,
+   null,
+   null
+  ],
+  [
+   "Abu",
+   "the same, cropped, flipped and brighter",
+   "review",
+   0.913631188231622,
+   null,
+   294
+  ]
+ ],
+ "minutes": 140.12656663656236
+}
