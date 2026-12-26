@@ -5,8 +5,8 @@ Sponsor a rescue animal once. Each part of the gift is sent only when a new phot
 Built for the [PetFinder.my – AI Fur Good](https://www.kaggle.com/competitions/petfinder-ai-fur-good) hackathon.
 
 - **Live demo:** https://still-me.pages.dev
-- **Video:** _link added when the video goes online_
-- **Notebook:** _link added when the notebook goes public_
+- **Video:** https://youtu.be/Ab9Y69ZBm7E
+- **Notebook:** https://www.kaggle.com/code/danieltchomtchi/still-me-same-animal-new-photo
 
 ## What it does
 
